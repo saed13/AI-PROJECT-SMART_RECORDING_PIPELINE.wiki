@@ -1,0 +1,1 @@
+Welcome to the AI-PROJECT-SMART_RECORDING_PIPELINE wiki!
